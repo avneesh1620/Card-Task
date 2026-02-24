@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 80px 0px 80px;
+    margin-top: 50px;
+}
+
+#box{
+    width: 320px;
+    height: 400px;
+    border: 2px solid #c2c1c0;
+    border-radius: 30px ;
+    padding: 15px 15px 5px 15px;
+    box-shadow: 0 4px 10px rgba(24, 24, 24, 0.15);
+}
+
+#logo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logopic{
+    border: 2px solid black;
+    border-radius: 100%;
+}
+
+.icon{
+    padding: 5px 15px 5px 15px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    color: gray;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+i{
+    font-size: 15px;
+}
+
+#icon{
+    background-color: gray;
+    color: black;
+}
+
+#heading1{
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+
+#days{
+    color: gray;
+}
+
+#attribute{
+    display: flex;
+    gap: 10px;
+}
+
+#attribute_value{
+    padding: 5px 12px 5px 12px;
+    border-radius: 10px;
+    background-color: #c2c1c0;
+}
+
+
+.horizontal{
+    height: 2px;
+    border: none;
+    background-color: #c2c1c0;
+}
+
+
+#booking{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#location{
+    color: gray;
+}
+
+#button{
+    padding: 9px 15px 9px 15px;
+    background-color: black;
+    border-radius: 10px;
+}
+
+#price{
+    color: #292a2c;
+}
+
+#apply{
+    color: white;
+}
